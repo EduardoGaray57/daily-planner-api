@@ -107,7 +107,7 @@ CORS_ALLOWED_ORIGINS=
 
 ## 🔗 Proyectos relacionados
 
-- [daily-planner-api](https://github.com/EduardoGaray57/daily-planner-api) — Backend Django REST de esta aplicación
+- [daily-planner-web](https://github.com/EduardoGaray57/daily-planner-web) — Frontend React de esta aplicación
 - [inventory-api](https://github.com/EduardoGaray57/inventory-api) — API REST de gestión de inventario con Swagger
 
 ---
