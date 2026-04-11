@@ -10,7 +10,7 @@ SECRET_KEY = os.getenv('SECRET_KEY')
 
 DEBUG = os.getenv('DEBUG', 'False') == 'True'
 
-ALLOWED_HOSTS = ['daily-planner-api-production.up.railway.app']
+ALLOWED_HOSTS = ['daily-planner-api-production.up.railway.app', 'localhost', 'backend', 'nginx']
 
 INSTALLED_APPS = [
     'django.contrib.admin',
